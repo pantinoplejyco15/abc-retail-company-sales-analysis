@@ -4,7 +4,7 @@ An interactive Excel dashboard that analyses two years of online sales for ABC R
 
 > **Synthetic data.** I created this dataset for my portfolio. It does not represent a real company.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ---
 
