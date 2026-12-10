@@ -109,7 +109,7 @@ All PivotTables are filtered to Completed orders and connected to the Year, Quar
 | File | Description |
 | --- | --- |
 | `ABC_Retail_Ecommerce_Dashboard.xlsx` | Workbook with Dashboard, Tables (PivotTables), cleaned data, data dictionary and cleaning log |
-| `images/dashboard.png` | Dashboard screenshot |
+| `dashboard.png` | Dashboard screenshot |
 | `README.md` | This document |
 
 ## 12. How to use the workbook
